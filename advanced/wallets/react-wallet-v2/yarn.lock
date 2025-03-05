@@ -2366,6 +2366,13 @@
   dependencies:
     tslib "^2.4.0"
 
+"@taquito/core@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/core/-/core-21.0.3.tgz#41d5a717ea3893a9dffb5438d5c4fb02b2060980"
+  integrity sha512-cH1Go/5l+EmbQxDwPNtJUKJMx5BLENQR3fZPLc3NUr1y8XTs8cZDsWIqe41vQYbTekLHC1hE9IvXLB3XDMZgmg==
+  dependencies:
+    json-stringify-safe "^5.0.1"
+
 "@taquito/http-utils@^15.1.0":
   version "15.1.0"
   resolved "https://registry.yarnpkg.com/@taquito/http-utils/-/http-utils-15.1.0.tgz#66f3ce220c483e33d6b31bca6e0c76b5b895ed9b"
@@ -2373,6 +2380,14 @@
   dependencies:
     "@vespaiach/axios-fetch-adapter" "github:ecadlabs/axios-fetch-adapter"
     axios "^0.26.0"
+
+"@taquito/http-utils@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/http-utils/-/http-utils-21.0.3.tgz#88fa82ba4ef8bcff601d78d10c7248e33a7d8b11"
+  integrity sha512-lOY5wX3zLwMSv7rqjJMv8qqmPw3yDoh0zxPkpnWHknZeoCxX9MDCZxcMWkWmGcK+EztAJZ1nvF7xvDehjl2ngQ==
+  dependencies:
+    "@taquito/core" "^21.0.3"
+    node-fetch "^2.7.0"
 
 "@taquito/local-forging@^15.1.0":
   version "15.1.0"
@@ -2382,10 +2397,26 @@
     "@taquito/utils" "^15.1.0"
     bignumber.js "^9.1.0"
 
+"@taquito/local-forging@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/local-forging/-/local-forging-21.0.3.tgz#e966e996518bd9e94f5590fef29f7d24b7597dc1"
+  integrity sha512-VxDVVwocICyyrDb/5mRJC4k7/mkStW7YEiKbnpQSngwbzhnlCDrVVnWNPyavM4ZeH4m2egJBlUhSQBkA7jJbHg==
+  dependencies:
+    "@taquito/core" "^21.0.3"
+    "@taquito/utils" "^21.0.3"
+    bignumber.js "^9.1.2"
+
 "@taquito/michel-codec@^15.1.0":
   version "15.1.0"
   resolved "https://registry.yarnpkg.com/@taquito/michel-codec/-/michel-codec-15.1.0.tgz#b4452757ff02c40b110ec5ecafad1f659e1de4e3"
   integrity sha512-wKucIhs7vhaq5H+YSF2f6Qu9+g+QiEL6MPc5ROpxBrXJTeKSwBOEIpfqcKfkfMuecJyHZJW3glNfkpAVTCgkxg==
+
+"@taquito/michel-codec@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/michel-codec/-/michel-codec-21.0.3.tgz#03788c9d3ba94a384936faa3e040cdc6f51ed3b6"
+  integrity sha512-5cGyAHFDw8Da/5HfaLObENW3ZMFVjzd2DErboVFBd0ErJT71OBXUL44FQsKRG9iXW4hKwZbPzXvrnbmWEgjwMQ==
+  dependencies:
+    "@taquito/core" "^21.0.3"
 
 "@taquito/michelson-encoder@^15.1.0":
   version "15.1.0"
@@ -2397,6 +2428,17 @@
     bignumber.js "^9.1.0"
     fast-json-stable-stringify "^2.1.0"
 
+"@taquito/michelson-encoder@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/michelson-encoder/-/michelson-encoder-21.0.3.tgz#4783ddda03fe1cb20eb55a7eddb1288755733a79"
+  integrity sha512-ug/0p49GafDNJ5A2vPMlb8KmpIGOsUQByeBchERed/+LJCDG7xyDhgZCJz5u83d8N4RgneNQQLYzEdhHcX7TGA==
+  dependencies:
+    "@taquito/core" "^21.0.3"
+    "@taquito/rpc" "^21.0.3"
+    "@taquito/utils" "^21.0.3"
+    bignumber.js "^9.1.2"
+    fast-json-stable-stringify "^2.1.0"
+
 "@taquito/rpc@^15.1.0":
   version "15.1.0"
   resolved "https://registry.yarnpkg.com/@taquito/rpc/-/rpc-15.1.0.tgz#47f973d1f7d15cb56a4095c7a2a4d1803c5181c7"
@@ -2406,10 +2448,20 @@
     "@taquito/utils" "^15.1.0"
     bignumber.js "^9.1.0"
 
-"@taquito/signer@^15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@taquito/signer/-/signer-15.1.0.tgz#0cb7bc9612e7f5ffbefc274f0aa6da27f5d755fd"
-  integrity sha512-VP7hS8cYQ6cMerVkbD5X3AqpoIXvh72xNuv3++R4reEjdl+E3VWs1CZZGnJj6yzlFV21SrdGKSILx8Rl3Ql4DA==
+"@taquito/rpc@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/rpc/-/rpc-21.0.3.tgz#72b35090f460fbc75c891e2fbf0761e387910d85"
+  integrity sha512-ndNsyvSuPHfTe7UB2IpOaSNxGByROycS0VCTlLpe2rs3FSgSQOdLKdq90LWtUmovbPkU0N08httnZl8NvPoxjw==
+  dependencies:
+    "@taquito/core" "^21.0.3"
+    "@taquito/http-utils" "^21.0.3"
+    "@taquito/utils" "^21.0.3"
+    bignumber.js "^9.1.2"
+
+"@taquito/signer@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/signer/-/signer-21.0.3.tgz#ef01746a7eb6000cc5aa3f6f3a9bdc21ad17b689"
+  integrity sha512-OZAhv/QY4Ve+IjKgIKklRE7U11G5HBxOOk1BvtLQWSnmyy9T3g0bEy0hW8RvzpyeWzX82InNoPfaw795G9WBhA==
   dependencies:
     "@stablelib/blake2b" "^1.0.1"
     "@stablelib/ed25519" "^1.0.3"
@@ -2417,11 +2469,12 @@
     "@stablelib/nacl" "^1.0.4"
     "@stablelib/pbkdf2" "^1.0.1"
     "@stablelib/sha512" "^1.0.1"
-    "@taquito/taquito" "^15.1.0"
-    "@taquito/utils" "^15.1.0"
-    "@types/bn.js" "^5.1.1"
-    bip39 "^3.0.4"
-    elliptic "^6.5.4"
+    "@taquito/core" "^21.0.3"
+    "@taquito/taquito" "^21.0.3"
+    "@taquito/utils" "^21.0.3"
+    "@types/bn.js" "^5.1.5"
+    bip39 "3.1.0"
+    elliptic "^6.6.1"
     pbkdf2 "^3.1.2"
     typedarray-to-buffer "^4.0.0"
 
@@ -2439,6 +2492,21 @@
     bignumber.js "^9.1.0"
     rxjs "^6.6.3"
 
+"@taquito/taquito@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/taquito/-/taquito-21.0.3.tgz#454ce8e6d8b930dad0b94caf839ad15af7e3e715"
+  integrity sha512-o6isKFLrK8+TRJaaHJB7/JT+a8Tk1yGxgEZ1boYfyRbUQE2lNYKaYKI0vilV++wvI8E6f5SmdY1+PGaHNoOJvQ==
+  dependencies:
+    "@taquito/core" "^21.0.3"
+    "@taquito/http-utils" "^21.0.3"
+    "@taquito/local-forging" "^21.0.3"
+    "@taquito/michel-codec" "^21.0.3"
+    "@taquito/michelson-encoder" "^21.0.3"
+    "@taquito/rpc" "^21.0.3"
+    "@taquito/utils" "^21.0.3"
+    bignumber.js "^9.1.2"
+    rxjs "^7.8.1"
+
 "@taquito/utils@^15.1.0":
   version "15.1.0"
   resolved "https://registry.yarnpkg.com/@taquito/utils/-/utils-15.1.0.tgz#c72f07c4fe369920620809a23808817db4b7a221"
@@ -2454,6 +2522,22 @@
     elliptic "^6.5.4"
     typedarray-to-buffer "^4.0.0"
 
+"@taquito/utils@^21.0.3":
+  version "21.0.3"
+  resolved "https://registry.yarnpkg.com/@taquito/utils/-/utils-21.0.3.tgz#7e352d3f87de9cba179bbe40392edc18a12558a8"
+  integrity sha512-E32vE3CA8Cw0XXWgIXVi9D4siXfdYCuQdLRRPczyGIXLF8UOmLLP21GfAZdBnMV1nnVLkSIVTEtMwRt1yZwudg==
+  dependencies:
+    "@stablelib/blake2b" "^1.0.1"
+    "@stablelib/ed25519" "^1.0.3"
+    "@taquito/core" "^21.0.3"
+    "@types/bs58check" "^2.1.2"
+    bignumber.js "^9.1.2"
+    blakejs "^1.2.1"
+    bs58check "^3.0.1"
+    buffer "^6.0.3"
+    elliptic "^6.6.1"
+    typedarray-to-buffer "^4.0.0"
+
 "@types/bn.js@^5.1.1":
   version "5.1.5"
   resolved "https://registry.yarnpkg.com/@types/bn.js/-/bn.js-5.1.5.tgz#2e0dacdcce2c0f16b905d20ff87aedbc6f7b4bf0"
@@ -2461,7 +2545,14 @@
   dependencies:
     "@types/node" "*"
 
-"@types/bs58check@^2.1.0":
+"@types/bn.js@^5.1.5":
+  version "5.1.6"
+  resolved "https://registry.yarnpkg.com/@types/bn.js/-/bn.js-5.1.6.tgz#9ba818eec0c85e4d3c679518428afdf611d03203"
+  integrity sha512-Xh8vSwUeMKeYYrj3cX4lGQgFSF/N03r+tv4AiLl1SucqV+uTQpxRcnM8AkXKHwYP9ZPXOYXRr2KPXpVlIvqh9w==
+  dependencies:
+    "@types/node" "*"
+
+"@types/bs58check@^2.1.0", "@types/bs58check@^2.1.2":
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/@types/bs58check/-/bs58check-2.1.2.tgz#ca6264599cd9c0bdfeb839a0927f13a9cb77ba0f"
   integrity sha512-xpXaQlOIY1KoXlA/ytHGHpEIU87PJt+g9SH7nC6HdCgaBwT2IEZIwBMHbjuX6BpnfbiUMlmwqurdLDwXpcdmSA==
@@ -3235,6 +3326,11 @@ base-x@^3.0.2:
   dependencies:
     safe-buffer "^5.0.1"
 
+base-x@^4.0.0:
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/base-x/-/base-x-4.0.0.tgz#d0e3b7753450c73f8ad2389b5c018a4af7b2224a"
+  integrity sha512-FuwxlW4H5kh37X/oW59pwTzzTKRzfrrQwhmyspRM7swOEZcHtDZSCt45U6oKgtuFE+WYPblePMVIPR4RZrh/hw==
+
 base-x@^5.0.0:
   version "5.0.0"
   resolved "https://registry.yarnpkg.com/base-x/-/base-x-5.0.0.tgz#6d835ceae379130e1a4cb846a70ac4746f28ea9b"
@@ -3267,7 +3363,7 @@ bignumber.js@9.0.1:
   resolved "https://registry.yarnpkg.com/bignumber.js/-/bignumber.js-9.0.1.tgz#8d7ba124c882bfd8e43260c67475518d0689e4e5"
   integrity sha512-IdZR9mh6ahOBv/hYGiXyVuyCetmGJhtYkqLBpTStdhEGjegpPlUawydyaF3pbIOFynJTpllEs+NP+CS9jKFLjA==
 
-bignumber.js@^9.0.1, bignumber.js@^9.1.0:
+bignumber.js@^9.0.1, bignumber.js@^9.1.0, bignumber.js@^9.1.2:
   version "9.1.2"
   resolved "https://registry.yarnpkg.com/bignumber.js/-/bignumber.js-9.1.2.tgz#b7c4242259c008903b13707983b5f4bbd31eda0c"
   integrity sha512-2/mKyZH9K85bzOEfhXDBFZTGd1CTs+5IHpeFQo9luiBG7hghdC851Pj2WAhb6E3R6b9tZj/XKhbg4fum+Kepug==
@@ -3294,7 +3390,7 @@ bip39@3.0.2:
     pbkdf2 "^3.0.9"
     randombytes "^2.0.1"
 
-bip39@^3.0.2, bip39@^3.0.4:
+bip39@3.1.0, bip39@^3.0.2:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/bip39/-/bip39-3.1.0.tgz#c55a418deaf48826a6ceb34ac55b3ee1577e18a3"
   integrity sha512-c9kiwdk45Do5GL0vJMe7tS95VjCii65mYAH7DfWl3uW8AVzXKQVUm64i3hzVybBDMp9r7j9iNxR85+ul8MdN/A==
@@ -3389,6 +3485,13 @@ bs58@^4.0.0, bs58@^4.0.1:
   dependencies:
     base-x "^3.0.2"
 
+bs58@^5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/bs58/-/bs58-5.0.0.tgz#865575b4d13c09ea2a84622df6c8cbeb54ffc279"
+  integrity sha512-r+ihvQJvahgYT50JD05dyJNKlmmSlMoOGwn1lCcEzanPglg7TxYjioQUYehQ9mAR/+hOSd2jRc/Z2y5UxBymvQ==
+  dependencies:
+    base-x "^4.0.0"
+
 bs58check@^2.1.2:
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/bs58check/-/bs58check-2.1.2.tgz#53b018291228d82a5aa08e7d796fdafda54aebfc"
@@ -3397,6 +3500,14 @@ bs58check@^2.1.2:
     bs58 "^4.0.0"
     create-hash "^1.1.0"
     safe-buffer "^5.1.2"
+
+bs58check@^3.0.1:
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/bs58check/-/bs58check-3.0.1.tgz#2094d13720a28593de1cba1d8c4e48602fdd841c"
+  integrity sha512-hjuuJvoWEybo7Hn/0xOrczQKKEKD63WguEjlhLExYs2wUBcebDC1jDNK17eEAD2lYfw82d5ASC1d7K3SWszjaQ==
+  dependencies:
+    "@noble/hashes" "^1.2.0"
+    bs58 "^5.0.0"
 
 buffer-reverse@^1.0.1:
   version "1.0.1"
@@ -3869,6 +3980,19 @@ elliptic@^6.5.7:
   version "6.5.7"
   resolved "https://registry.yarnpkg.com/elliptic/-/elliptic-6.5.7.tgz#8ec4da2cb2939926a1b9a73619d768207e647c8b"
   integrity sha512-ESVCtTwiA+XhY3wyh24QqRGBoP3rEdDUl3EDUUo9tft074fi19IrdpH7hLCMMP3CIj7jb3W96rn8lt/BqIlt5Q==
+  dependencies:
+    bn.js "^4.11.9"
+    brorand "^1.1.0"
+    hash.js "^1.0.0"
+    hmac-drbg "^1.0.1"
+    inherits "^2.0.4"
+    minimalistic-assert "^1.0.1"
+    minimalistic-crypto-utils "^1.0.1"
+
+elliptic@^6.6.1:
+  version "6.6.1"
+  resolved "https://registry.yarnpkg.com/elliptic/-/elliptic-6.6.1.tgz#3b8ffb02670bf69e382c7f65bf524c97c5405c06"
+  integrity sha512-RaddvvMatK2LJHqFJ+YA4WysVN5Ita9E35botqIYspQ4TkRAlCicdzKOjlyv/1Za5RyTNn7di//eEV0uTAfe3g==
   dependencies:
     bn.js "^4.11.9"
     brorand "^1.1.0"
@@ -6371,6 +6495,13 @@ rxjs@^6.6.3:
   integrity sha512-hTdwr+7yYNIT5n4AMYp85KA6yw2Va0FLa3Rguvbpa4W3I5xynaBZo41cM3XM+4Q6fRMj3sBYIR1VAmZMXYJvRQ==
   dependencies:
     tslib "^1.9.0"
+
+rxjs@^7.8.1:
+  version "7.8.2"
+  resolved "https://registry.yarnpkg.com/rxjs/-/rxjs-7.8.2.tgz#955bc473ed8af11a002a2be52071bf475638607b"
+  integrity sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==
+  dependencies:
+    tslib "^2.1.0"
 
 safe-array-concat@^1.0.1:
   version "1.0.1"
