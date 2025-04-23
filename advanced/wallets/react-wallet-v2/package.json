@@ -29,7 +29,7 @@
     "@polkadot/keyring": "^10.1.2",
     "@polkadot/types": "^9.3.3",
     "@rhinestone/module-sdk": "0.1.16",
-    "@solana/web3.js": "1.89.2",
+    "@solana/web3.js": "1.98.1",
     "@taquito/signer": "^15.1.0",
     "@taquito/taquito": "^15.1.0",
     "@types/semver": "^7.5.8",
